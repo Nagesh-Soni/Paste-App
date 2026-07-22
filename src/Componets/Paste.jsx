@@ -37,17 +37,6 @@ const Paste = () => {
     }
   };
 
-  // const sharePaste = async(paste) =>{
-  //   try {
-  //     await navigator.share({
-  //       title: paste.title,
-  //       text: paste.content,
-  //     })
-  //   } catch (error) {
-  //     console.log(error);
-  //   }
-  // }
-
   const sharePaste = async (id) => {
     const url = `${window.location.origin}/paste/${id}`;
 
@@ -65,14 +54,6 @@ const Paste = () => {
       toast.error("Unable to share");
     }
   };
-
-
-// const viewPaste = (paste) => {
-//   navigate(`/paste/${paste.id}`);
-// };
-
-
-
 
   return (
     <div>

@@ -60,7 +60,7 @@ const Home = () => {
     <div className="h-screen  bg-zinc-950 flex items-center justify-center px-4">
       <div className="w-full max-w-3xl bg-zinc-900 border border-zinc-800 rounded-xl p-6 shadow-lg">
         <h1 className="text-3xl font-bold text-white mb-6">
-          Create New Paste
+           { pasteId ? "Update the Paste" : "Create a new Paste"}
         </h1>
 
         {/* Title Input */}
