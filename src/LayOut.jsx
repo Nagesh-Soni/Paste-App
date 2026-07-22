@@ -1,15 +1,13 @@
 import React from 'react'
 import { Outlet } from "react-router-dom";
 import Navbar from './Componets/Navbar';
-
 const LayOut = () => {
   return (
     <>
-    <div className="h-screen bg-zinc-950 overflow-hidden">
+    <div className="min-h-screen bg-zinc-950">
   <Navbar />
-  <main className="h-[calc(100vh-80px)]">
-    <Outlet />
-  </main>
+  <Outlet />
+  
 </div>
     
     </>

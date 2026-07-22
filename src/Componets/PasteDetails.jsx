@@ -29,7 +29,7 @@ const PasteDetails = () => {
 
   return (
     <div className="min-h-screen bg-zinc-950 text-white px-5 py-10">
-      <div className="max-w-4xl mx-auto relative bg-zinc-950/60 border border-white/10 rounded-2xl shadow-lg shadow-cyan-500/5 overflow-hidden">
+      <div className="max-w-7xl mx-auto relative bg-zinc-950/60 border border-white/10 rounded-2xl shadow-lg shadow-cyan-500/5 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-transparent" />
 
         {/* Header */}
@@ -68,7 +68,7 @@ const PasteDetails = () => {
           </pre>
         </div>
 
-        {/* Footer */}
+        
         <div className="relative z-10 border-t border-white/10 p-5 flex justify-between">
           <Link
             to="/paste"
